@@ -1,0 +1,14 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.rsuser
+
+# Logs y temporales
+*.log
+*.tmp
+
+# Backups locales
+Backup/
+*.bak
